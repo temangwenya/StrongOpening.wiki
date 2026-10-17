@@ -1,8 +1,8 @@
 ---
 
-# 👩🏾‍💻 Developer
+# 👩🏾‍💻 Developer (Tema Ngwenya)
 **Student Developer**  
-**Academic Project**  
+**Personal Project**  
 **Course:** BSc IT - Software Engineering  
 **Module:** Vibes
 
