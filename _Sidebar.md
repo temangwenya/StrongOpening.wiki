@@ -1,8 +1,9 @@
 ---
 
-# 👩🏾‍💻 Developer
+# 👩🏾‍💻 Developer: 
+### @temangwenya
 **Student Developer**  
-**Academic Project**  
+**Personal Project**  
 **Course:** BSc IT - Software Engineering  
 **Module:** Vibes
 
