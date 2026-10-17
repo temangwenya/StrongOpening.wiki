@@ -1,5 +1,5 @@
 # Table of Contents:
-* [Core Data/Metrics](https://github.com/temangwenya/StrongOpening/wiki/Core-Data-Metrics:)
+* [01. Core Data/Metrics](https://github.com/temangwenya/StrongOpening/wiki/Core-Data-Metrics:)
 * System Architecture
 * Requirements Engineering
 * Usability
