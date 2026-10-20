@@ -1,5 +1,5 @@
 # Table of Contents:
-* [Home](url)
+* [Home](https://github.com/temangwenya/StrongOpening/wiki)
 * [01. Core Data/Metrics](https://github.com/temangwenya/StrongOpening/wiki/01.-Core-Data-Metrics)
 * [02. Features & App Qualities](https://github.com/temangwenya/StrongOpening/wiki/02.-Features-&-App-Qualities)
 * [03. Requirements Engineering](url)
