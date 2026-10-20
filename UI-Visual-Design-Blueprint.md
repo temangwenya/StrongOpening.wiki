@@ -7,8 +7,9 @@
 - High-contrast deep backgrounds paired with glowing, neon cyan and pink borders.
 - Texts are different shades of purple/lavender... whatever makes you happy
 - Special buttons differ from the rest:
-  - Delete Routine is red
-  - More under Muscle Group in the Register New Exercises page has a dotted border to subtly differentiate it without terrorising the eyes. Omg why is this lowkey hard Im annoyed
+  - `Delete Routine` is red
+  - `More` under Muscle Group in the Register New Exercises page has a dotted border to subtly differentiate it without terrorising the eyes. 
+> `Omg why is this lowkey hard Im annoyed`
 ### Terminology: 
 - To keep the arcade immersion alive, standard fitness terms are re-themed in the UI. We got:
   - Workouts $\rightarrow$ Fighter Routines
